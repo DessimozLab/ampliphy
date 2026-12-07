@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you use AmpliPhy, please cite the article below.
+title: AmpliPhy
+type: software
+authors:
+  - given-names: Dongwook
+    family-names: Kim
+repository-code: https://github.com/DessimozLab/ampliphy
+license: MIT
+preferred-citation:
+  type: article
+  title: AmpliPhy improves gene trees by adding homologous sequences without affecting alignments
+  authors:
+    - given-names: Dongwook
+      family-names: Kim
+    - given-names: Manuel
+      family-names: Gil
+    - given-names: Kazutaka
+      family-names: Katoh
+    - given-names: Christophe
+      family-names: Dessimoz
+  journal: Bioinformatics Advances
+  year: 2026
+  volume: 6
+  issue: 1
+  start: vbag222
+  doi: 10.1093/bioadv/vbag222

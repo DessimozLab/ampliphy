@@ -6,7 +6,7 @@
 
 ## Publication
 Please cite:
-> Kim, D., Gil, M., Katoh, K. & Dessimoz, C. (2026). AmpliPhy improves gene trees by adding homologous sequences without affecting alignments. _Bioinformatics Advances_, vbag222. [doi.org/10.1093/bioadv/vbag222](https://doi.org/10.1093/bioadv/vbag222)
+> Kim, D., Gil, M., Katoh, K. & Dessimoz, C. (2026). AmpliPhy improves gene trees by adding homologous sequences without affecting alignments. _Bioinformatics Advances_, 6(1), vbag222. [doi.org/10.1093/bioadv/vbag222](https://doi.org/10.1093/bioadv/vbag222)
 
 ## Quick start
 
@@ -341,9 +341,7 @@ If an MSA contains fewer than four sequences, bootstrap options are disabled for
 
 ## Citation
 
-When using AmpliPhy, please cite the AmpliPhy preprint:
-
-- AmpliPhy preprint: [doi.org/10.64898/2026.01.26.701724](https://www.biorxiv.org/content/10.64898/2026.01.26.701724)
+When using AmpliPhy, please cite the [peer-reviewed publication](#publication). Citation metadata is available in [CITATION.cff](CITATION.cff).
 
 AmpliPhy also relies on the following tools:
 
